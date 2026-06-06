@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Productos</title>
+</head>
+<body>
+
+    <h2>Registro de Productos</h2>
+
+    <input type="text" id="producto" placeholder="Nombre del producto">
+    <input type="number" id="cantidad" placeholder="Cantidad">
+    <input type="number" id="precio" placeholder="Precio">
+
+    <button id="agregar">Agregar Producto</button>
+
+    <h3>Total General: S/. <span id="total">0</span></h3>
+    <h3>Cantidad de Productos: <span id="contador">0</span></h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Precio</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+    </table>
+
+    <script src="landa.js"></script>
+
+</body>
+</html>
